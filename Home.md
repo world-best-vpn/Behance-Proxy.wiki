@@ -10,7 +10,7 @@
 
 ## **如何使用 ViewTurbo 访问 Behance？**  
 1. **下载并安装 ViewTurbo**  
-   - 访问官网：[ViewTurbo 官网](https://viewturbo.github.io/web/)  
+   - 访问官网：[ViewTurbo 官网](https://viewturbo.net)  
    - 选择适合你的设备，完成安装。  
 
 2. **设置代理**  
@@ -21,4 +21,4 @@
    - 连接 ViewTurbo 后，打开 Behance，探索全球最优秀的设计作品！  
 
 ## **立即体验 ViewTurbo**  
-点击进入 [ViewTurbo 官网](https://viewturbo.github.io/web/)，快速配置代理，轻松访问 Behance，让你的设计灵感不再受限！🚀  
+点击进入 [ViewTurbo 官网](https://viewturbo.net)，快速配置代理，轻松访问 Behance，让你的设计灵感不再受限！🚀  
